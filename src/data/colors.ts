@@ -1,0 +1,21 @@
+export const NODE_FILL = '#345bdb';
+export const NODE_STROKE = '#2c3e50';
+export const EDGE_COLOR = '#95a5a6';
+export const SOURCE_RING = '#e74c3c';
+export const DEST_RING = '#2ecc71';
+
+export const COLOR_VISIT = '#e74c3c';
+export const COLOR_PROCESS = '#2ecc71';
+export const COLOR_IN_QUEUE = '#f39c12';
+export const COLOR_EXPLORE_EDGE = '#e67e22';
+export const COLOR_EDGE_SELECT = '#27ae60';
+export const COLOR_EDGE_REJECT = '#c0392b';
+export const COLOR_EDGE_CONSIDER = '#f1c40f';
+export const COLOR_RELAX_EDGE = '#00bcd4';
+export const COLOR_NO_UPDATE_EDGE = '#7f8c8d';
+export const COLOR_NEGATIVE_CYCLE = '#e91e63';
+export const COLOR_UPDATE_CELL = '#009688';
+export const COLOR_TSP_TOUR_EDGE = '#9b59b6';
+export const COLOR_TOPO_PUSH = '#1a237e';
+export const COLOR_REACH_FILL = '#FFD700';
+export const COLOR_REACH_STROKE = '#FF8C00';
